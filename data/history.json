@@ -1,11 +1,6 @@
 {
   "points": [
     {
-      "date": "2026-11-14",
-      "followers": 0,
-      "healthScore": 35
-    },
-    {
       "date": "2026-11-15",
       "followers": 0,
       "healthScore": 35
@@ -117,6 +112,11 @@
     },
     {
       "date": "2026-12-08",
+      "followers": 2,
+      "healthScore": 36
+    },
+    {
+      "date": "2026-12-09",
       "followers": 2,
       "healthScore": 36
     }
